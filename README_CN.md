@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Resources/AppIcon.svg" width="128" height="128" alt="MayLocation Icon">
+  <img src="Resources/AppIcon.png" width="128" height="128" alt="MayLocation Icon">
 </p>
 
 <h1 align="center">MayLocation</h1>
