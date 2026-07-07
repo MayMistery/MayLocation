@@ -4,9 +4,9 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Resources/AppIcon.svg</key>
+		<key>Resources/AppIcon.icns</key>
 		<data>
-		fLu1SaZJCSHBvNAz5sc3InjAsAo=
+		wvOp/3Xn/B+7Yp4oaBjYPQ302FQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -20,11 +20,11 @@
 			<key>requirement</key>
 			<string>cdhash H"6368a991926e930b6aea31b962168d32fe5937a7"</string>
 		</dict>
-		<key>Resources/AppIcon.svg</key>
+		<key>Resources/AppIcon.icns</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w60vOq3GMGyT1zoC7HuiHxMKNkprK9o6T4mNECStc6U=
+			wNbY/yTkiWHr2HEunRmuZt1fV5bl1fmIhu7+gmCU0Oo=
 			</data>
 		</dict>
 	</dict>

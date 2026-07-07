@@ -14,7 +14,7 @@ struct MapPanel: View {
     var body: some View {
         ZStack(alignment: .topTrailing) {
             MapReader { proxy in
-                Map(position: $position, interactionModes: .all) {
+                Map(position: $position, interactionModes: [.pan, .zoom, .rotate, .pitch]) {
                     if state.isSimulating, let fix = state.gpsSimulator.currentFix {
                         Annotation("", coordinate: CLLocationCoordinate2D(
                             latitude: fix.latitude, longitude: fix.longitude)) {
@@ -45,7 +45,7 @@ struct MapPanel: View {
                     }
                 }
                 .mapStyle(.standard(elevation: .realistic))
-                .gesture(
+                .simultaneousGesture(
                     SpatialTapGesture()
                         .onEnded { value in
                             if let coord = proxy.convert(value.location, from: .local) {
