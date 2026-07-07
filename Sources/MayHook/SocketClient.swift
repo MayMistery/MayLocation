@@ -12,9 +12,10 @@ final class SocketClient: @unchecked Sendable {
         let path = "/tmp/maylocation-\(pid)"
 
         Thread {
+            var backoff: UInt32 = 1
             while true {
                 self.fd = socket(AF_UNIX, SOCK_STREAM, 0)
-                guard self.fd >= 0 else { sleep(1); continue }
+                guard self.fd >= 0 else { sleep(backoff); continue }
 
                 var addr = sockaddr_un()
                 addr.sun_family = sa_family_t(AF_UNIX)
@@ -28,7 +29,13 @@ final class SocketClient: @unchecked Sendable {
                         Darwin.connect(self.fd, sockPtr, socklen_t(MemoryLayout<sockaddr_un>.size))
                     }
                 }
-                if result != 0 { close(self.fd); sleep(1); continue }
+                if result != 0 {
+                    close(self.fd)
+                    sleep(min(backoff, 10))
+                    backoff = min(backoff * 2, 10)
+                    continue
+                }
+                backoff = 1
                 fputs("[MayHook] Connected to coordinator\n", stderr)
                 self.readLoop()
                 sleep(1)
