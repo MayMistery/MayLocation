@@ -1,0 +1,2653 @@
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.xctest/Contents/MacOS/MayLocationPackageTests.dSYM/Contents/Resources/Swift/aarch64/_Testing_Foundation.swiftinterface
+  s_5535223a8a5bd4::t_ce352ce1331fdf 1-35
+.build/arm64-apple-macosx/debug/MayCoreTests.build/output-file-map.json
+  s_5535223a8a5bd4::t_5929b90f038422 12-18
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-4,19-24,32-33
+  s_5535223a8a5bd4::t_87304da5a2a30f 5-11
+  s_5535223a8a5bd4::t_e8dddb4eda767d 25-31
+.build/arm64-apple-macosx/debug/MayCore.build/WireProtocol.d
+  s_5535223a8a5bd4::t_87304da5a2a30f 1
+.build/arm64-apple-macosx/debug/MayHook.build/LocationHook.d
+  s_5535223a8a5bd4::t_74ae9efa3e14e5 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/ContentView.d
+  s_5535223a8a5bd4::t_14b28fe017e832 1
+.build/arm64-apple-macosx/release/MayHook.product/Objects.LinkFileList
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-13 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,13]}]}]}
+.build/arm64-apple-macosx/debug/MayCore.build/output-file-map.json
+  s_5535223a8a5bd4::t_5929b90f038422 19-25
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-18,26-33
+.build/arm64-apple-macosx/debug/MayHookC.build/FileHook.c.d
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1-691
+.build/arm64-apple-macosx/debug/MayLocation.product/Objects.LinkFileList
+  s_5535223a8a5bd4::t_c0a56a9c6c9679 9
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-2,4,13
+  s_5535223a8a5bd4::t_5929b90f038422 3
+  s_5535223a8a5bd4::t_e8dddb4eda767d 5-8,10-12,14-17
+.build/arm64-apple-macosx/debug/MayCore.build/NMEAFormatter.d
+  s_5535223a8a5bd4::t_97a9b55043b764 1
+.build/arm64-apple-macosx/release/MayHook.build/output-file-map.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-25 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,25]}]}]}
+.build/arm64-apple-macosx/release/MayLocationApp.build/output-file-map.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-85 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,85]}]}]}
+.build/arm64-apple-macosx/release/MayCore.build/sources
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-4 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,4]}]}]}
+.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-2 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,2]}]}]}
+.build/arm64-apple-macosx/release/MayHook.build/sources
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-3 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,3]}]}]}
+Sources/MayHookC/include/fishhook.h
+  s_5535223a8a5bd4::t_a1fe0ae8a3be04 1-15 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4caf808420981c22177f1a","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,15]}]}]}
+.build/arm64-apple-macosx/debug/MayHookC.build/fishhook.c.d
+  s_5535223a8a5bd4::t_73bccd513ebfc6 1-711 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafd78420981c22177f29","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,711]}]}]}
+.build/arm64-apple-macosx/debug/MayHook.build/include/MayHook-Swift.h
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-368,371-378
+  s_5535223a8a5bd4::t_74ae9efa3e14e5 369-370
+.build/workspace-state.json
+  s_5535223a8a5bd4::t_95caf67305ff0b 1-14
+.build/arm64-apple-macosx/debug/MayLocation-entitlement.plist
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-8
+.build/arm64-apple-macosx/release/plugin-tools-description.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-1370 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,1370]}]}]}
+.build/arm64-apple-macosx/debug/description.json
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-38,43-59,61-117,122-132,134-145,154-157,162-176,181-203,205-226,235-237,242-249,254-264,266-268,277-281,286-288,293-299,303-317,324-354,359-360,362-364,369-373,377-387,392,437-454,468-515,520,565-572,586-692,694-747,750,752-774,776-804,808-822,829-866,868,880-988,990-991,995-1038,1043-1059,1068,1073-1082,1087-1089,1095-1115,1120,1137-1139,1141-1172,1177-1183,1216,1233-1245,1250,1295-1326,1331-1334,1343-1346,1351-1374
+  s_5535223a8a5bd4::t_f8b940f6449c9b 265,269-276,282-284,290-292,300-302,318-323,355-358,361,365-368,374-376,393-395,400,456,521-523,528,574,805-807,823-828,870,989,992-994,1083-1086,1090-1094,1121-1135,1200,1209-1211,1251-1253,1258
+  s_5535223a8a5bd4::t_5929b90f038422 39-42,60,118-121,133,147-150,178,230-233,251,693,749,1039-1042,1064-1067,1116-1119,1173-1176,1327-1330,1339-1342
+  s_5535223a8a5bd4::t_e6c1adcf411f29 388-391,409-436,455,460-467,516-519,537-564,573,578-585,867,873-879,1184-1191,1196-1199,1205-1208,1212-1215,1221-1232,1246-1249,1267-1294
+  s_5535223a8a5bd4::t_c1ce46e7664936 396-399,401-408,457-459,524-527,529-536,575-577,869,871-872,1192-1195,1201-1204,1217-1220,1254-1257,1259-1266
+  s_5535223a8a5bd4::t_5059c86a36ba07 204,775
+  s_5535223a8a5bd4::t_f3656d91b6759e 285,289,1136,1140 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafbd8420981c22177f23","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Single":285},{"Single":289},{"Single":1136},{"Single":1140}]}]}
+  s_5535223a8a5bd4::t_e8dddb4eda767d 158-161,179-180,238-241,252-253,751,1069-1072,1347-1350
+  s_5535223a8a5bd4::t_87304da5a2a30f 146,151-153,177,227-229,234,250,748,1060-1063,1335-1338
+.superpowers/brainstorm/23245-1783401715/content/ui-direction.html
+  s_5535223a8a5bd4::t_e4ce1bd7b66034 1-70
+.build/arm64-apple-macosx/debug/MayHookC.build/module.modulemap
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1-4
+.superpowers/brainstorm/23245-1783401715/state/server.pid
+  s_5535223a8a5bd4::t_e4ce1bd7b66034 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/ProcessManager.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/debug/MayCore.build/FingerprintProfile.d
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1
+.build/arm64-apple-macosx/debug/MayHook.build/include/module.modulemap
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-3
+.build/arm64-apple-macosx/release/MayLocationApp.build/MayLocationApp.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-16 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,16]}]}]}
+.build/arm64-apple-macosx/release/MayLocationApp.build/sources
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-13 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,13]}]}]}
+.build/arm64-apple-macosx/debug/libMayHook.dylib.dSYM/Contents/Resources/Relocations/aarch64/libMayHook.dylib.yml
+  s_5535223a8a5bd4::t_06276a7ac4a90e 1-5
+MayLocation.app/Contents/_CodeSignature/CodeResources
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-125 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,125]}]}]}
+.build/arm64-apple-macosx/debug/MayHook.build/Placeholder.d
+  s_5535223a8a5bd4::t_87304da5a2a30f 1
+.build/arm64-apple-macosx/release/MayLocation.product/Objects.LinkFileList
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-17 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,17]}]}]}
+.build/arm64-apple-macosx/release/MayHook.build/include/module.modulemap
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-3 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,3]}]}]}
+.build/arm64-apple-macosx/debug/MayHook.build/output-file-map.json
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-4,25-26
+  s_5535223a8a5bd4::t_f8b940f6449c9b 5-24
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.xctest/Contents/MacOS/MayLocationPackageTests.dSYM/Contents/Info.plist
+  s_5535223a8a5bd4::t_ce352ce1331fdf 1-20
+.build/arm64-apple-macosx/debug/MayHook.build/sources
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1-3
+.build/arm64-apple-macosx/debug/Modules/MayHook.abi.json
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-9
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.xctest/Contents/MacOS/MayLocationPackageTests.dSYM/Contents/Resources/Swift/aarch64/Testing.swiftinterface
+  s_5535223a8a5bd4::t_ce352ce1331fdf 1-1303
+.build/arm64-apple-macosx/debug/MayHook.product/Objects.LinkFileList
+  s_5535223a8a5bd4::t_c0a56a9c6c9679 5-8
+  s_5535223a8a5bd4::t_5929b90f038422 3
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-2,4
+  s_5535223a8a5bd4::t_73bccd513ebfc6 9 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafd78420981c22177f29","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Single":9}]}]}
+.build/arm64-apple-macosx/release/MayHookC.build/RendererHook.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-709 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,709]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.xctest/Contents/MacOS/MayLocationPackageTests.dSYM/Contents/Resources/Relocations/aarch64/MayLocationPackageTests.yml
+  s_5535223a8a5bd4::t_ce352ce1331fdf 1-5
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/MayLocationPackageTests.emit-module.d
+  s_5535223a8a5bd4::t_356b6cfcc76908 1-4
+.build/arm64-apple-macosx/debug/MayCoreTests.build/WireProtocolTests.d
+  s_5535223a8a5bd4::t_e8dddb4eda767d 1
+.build/arm64-apple-macosx/release/MayCore.build/output-file-map.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-31 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,31]}]}]}
+.build/arm64-apple-macosx/release/MayHookC.build/IOKitHook.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-912 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,912]}]}]}
+.build/arm64-apple-macosx/release/MayHookC.build/entry.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-180 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,180]}]}]}
+.build/arm64-apple-macosx/release/Modules/MayHook.abi.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-9 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,9]}]}]}
+.build/arm64-apple-macosx/release/libMayHook.dylib.dSYM/Contents/Resources/Relocations/aarch64/libMayHook.dylib.yml
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-5 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,5]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.product/Objects.LinkFileList
+  s_5535223a8a5bd4::t_356b6cfcc76908 1-2,4-5,7,9
+  s_5535223a8a5bd4::t_5929b90f038422 3,6
+  s_5535223a8a5bd4::t_e8dddb4eda767d 8
+.superpowers/brainstorm/23245-1783401715/state/server.log
+  s_5535223a8a5bd4::t_e4ce1bd7b66034 1-6
+  s_5535223a8a5bd4::t_5a8cc66e437b12 7
+.build/arm64-apple-macosx/debug/MayLocationApp.build/FingerprintTab.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/debug/Modules/MayCoreTests.abi.json
+  s_5535223a8a5bd4::t_06276a7ac4a90e 1-9
+.build/arm64-apple-macosx/debug/MayCore.build/sources
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-2,4
+  s_5535223a8a5bd4::t_5929b90f038422 3
+.build/plugin-tools.yaml
+  s_5535223a8a5bd4::t_f3656d91b6759e 58,69-76,142,181,188 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafbd8420981c22177f23","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Single":58},{"Range":[69,76]},{"Single":142},{"Single":181},{"Single":188}]}]}
+  s_5535223a8a5bd4::t_e6c1adcf411f29 92,211
+  s_5535223a8a5bd4::t_a7bb80876d8f43 6-14,16-17,35-36,38,41-42,44,47-48,50,53-54,56,59-62,65,67-68,78,80-84,86-91,93-94,96,98-102,105,107,109-113,116,118,120,122-123,125,127-128,130,132-133,135,137-138,140,143,145,147-148,150,152-153,155,157-158,160,162-163,165,167-168,170,172,174-175,177,179,182-186,189,191,193-200,202-207,209-210,212,214,216-217,219,221,223-226 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cade68420981c22177eed","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[6,14]},{"Range":[16,17]},{"Range":[35,36]},{"Single":38},{"Range":[41,42]},{"Single":44},{"Range":[47,48]},{"Single":50},{"Range":[53,54]},{"Single":56},{"Range":[59,62]},{"Single":65},{"Range":[67,68]},{"Single":78},{"Range":[80,84]},{"Range":[86,91]},{"Range":[93,94]},{"Single":96},{"Range":[98,102]},{"Single":105},{"Single":107},{"Range":[109,113]},{"Single":116},{"Single":118},{"Single":120},{"Range":[122,123]},{"Single":125},{"Range":[127,128]},{"Single":130},{"Range":[132,133]},{"Single":135},{"Range":[137,138]},{"Single":140},{"Single":143},{"Single":145},{"Range":[147,148]},{"Single":150},{"Range":[152,153]},{"Single":155},{"Range":[157,158]},{"Single":160},{"Range":[162,163]},{"Single":165},{"Range":[167,168]},{"Single":170},{"Single":172},{"Range":[174,175]},{"Single":177},{"Single":179},{"Range":[182,186]},{"Single":189},{"Single":191},{"Range":[193,200]},{"Range":[202,207]},{"Range":[209,210]},{"Single":212},{"Single":214},{"Range":[216,217]},{"Single":219},{"Single":221},{"Range":[223,226]}]}]}
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-5,15,18-25,29-34,37,39,43,45,49,51,55,57,79,85,95,97,103-104,106,108,114-115,117,119,121,124,126,129,131,134,136,144,146,149,151,154,156,159,161,164,166,171,173,178,180,187,192,201,208,213,215,218,220,222,227-229,231-234
+  s_5535223a8a5bd4::t_5929b90f038422 40,169
+  s_5535223a8a5bd4::t_f8b940f6449c9b 26-28,52,63-64,66,77,139,141,190,230
+  s_5535223a8a5bd4::t_e8dddb4eda767d 46,176
+.build/arm64-apple-macosx/debug/MayLocationApp.build/InjectionEngine.d
+  s_5535223a8a5bd4::t_c1ce46e7664936 1
+.build/arm64-apple-macosx/debug/MayCoreTests.build/PlaceholderTest.d
+  s_5535223a8a5bd4::t_e8dddb4eda767d 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/GPSSimulator.d
+  s_5535223a8a5bd4::t_7cd688bc86c46d 1
+.build/arm64-apple-macosx/release/MayHookC.build/NetworkHook.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-691 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,691]}]}]}
+.build/arm64-apple-macosx/debug/Modules/MayCore.abi.json
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-9
+.build/arm64-apple-macosx/debug/MayHookC.build/SysctlHook.c.d
+  s_5535223a8a5bd4::t_97a9b55043b764 1-691
+.build/arm64-apple-macosx/debug/MayLocationApp.build/AppState.d
+  s_5535223a8a5bd4::t_14b28fe017e832 1
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/runner.d
+  s_5535223a8a5bd4::t_356b6cfcc76908 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/MayLocationApp.emit-module.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1-3
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/output-file-map.json
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-12
+.build/arm64-apple-macosx/debug/MayLocationApp.build/output-file-map.json
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-4,12-17,95-96
+  s_5535223a8a5bd4::t_f8b940f6449c9b 18,26-31
+  s_5535223a8a5bd4::t_e6c1adcf411f29 5-11,46-94
+  s_5535223a8a5bd4::t_c1ce46e7664936 19-25,32-45
+.build/arm64-apple-macosx/debug/MayLocationApp.build/MapPanel.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/release/MayCoreTests.build/output-file-map.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-31 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,31]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationApp.build/sources
+  s_5535223a8a5bd4::t_7cd688bc86c46d 4
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1,7-13
+  s_5535223a8a5bd4::t_87304da5a2a30f 2
+  s_5535223a8a5bd4::t_c1ce46e7664936 3,5-6
+.build/arm64-apple-macosx/release/MayHookC.build/SysctlHook.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-691 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,691]}]}]}
+.build/arm64-apple-macosx/debug/MayCoreTests.build/MayCoreTests.emit-module.d
+  s_5535223a8a5bd4::t_e8dddb4eda767d 1-3
+.build/arm64-apple-macosx/debug/MayCoreTests.build/sources
+  s_5535223a8a5bd4::t_87304da5a2a30f 1,3
+  s_5535223a8a5bd4::t_5929b90f038422 2
+  s_5535223a8a5bd4::t_e8dddb4eda767d 4
+.build/arm64-apple-macosx/debug/Modules/MayLocationApp.abi.json
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-9
+.build/arm64-apple-macosx/debug/libMayHook.dylib.dSYM/Contents/Info.plist
+  s_5535223a8a5bd4::t_06276a7ac4a90e 1-20
+.build/arm64-apple-macosx/debug/MayLocationApp.build/NMEAServer.d
+  s_5535223a8a5bd4::t_c1ce46e7664936 1
+.build/arm64-apple-macosx/release/MayCore.build/MayCore.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-8 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,8]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/include/module.modulemap
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-3
+.build/debug.yaml
+  s_5535223a8a5bd4::t_f3656d91b6759e 58,69-76,142,181,188 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafbd8420981c22177f23","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Single":58},{"Range":[69,76]},{"Single":142},{"Single":181},{"Single":188}]}]}
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-9,11-15,18-25,29-39,41-45,47-51,53-57,59-61,78-85,87-91,93-108,110-121,123-126,128-136,138,144-151,153-166,171-173,178-180,182-183,185-187,192-194,196-197,199-208,213-218,220-222,224-225,227-229,231-234
+  s_5535223a8a5bd4::t_e8dddb4eda767d 46,109,127,174-176,223
+  s_5535223a8a5bd4::t_5929b90f038422 40,122,167-169
+  s_5535223a8a5bd4::t_e6c1adcf411f29 86,92,152,195,209-211
+  s_5535223a8a5bd4::t_f8b940f6449c9b 10,16-17,26-28,52,62-68,77,137,139-141,143,189-191,212,230
+  s_5535223a8a5bd4::t_289781a2df44fc 170,177,184,198,219,226
+.build/arm64-apple-macosx/debug/MayCoreTests.build/FingerprintProfileTests.d
+  s_5535223a8a5bd4::t_e8dddb4eda767d 1
+.build/arm64-apple-macosx/debug/plugin-tools-description.json
+  s_5535223a8a5bd4::t_f8b940f6449c9b 265,269-276,282-284,290-292,300-302,318-323,355-358,361,365-368,374-376,393-395,400,456,521-523,528,574,805-807,823-828,870,989,992-994,1083-1086,1090-1094,1121-1135,1200,1209-1211,1251-1253,1258
+  s_5535223a8a5bd4::t_5059c86a36ba07 204,775
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-38,43-59,61-117,122-132,134-146,151-157,162-177,181-203,205-229,234-237,242-250,254-264,266-268,277-281,286-288,293-299,303-317,324-354,359-360,362-364,369-373,377-387,392,437-454,468-515,520,565-572,586-692,694-748,750,752-774,776-804,808-822,829-866,868,880-988,990-991,995-1038,1043-1063,1068,1073-1082,1087-1089,1095-1115,1120,1137-1139,1141-1172,1177-1183,1216,1233-1245,1250,1295-1326,1331-1338,1343-1346,1351-1374
+  s_5535223a8a5bd4::t_c1ce46e7664936 396-399,401-408,457-459,524-527,529-536,575-577,869,871-872,1192-1195,1201-1204,1217-1220,1254-1257,1259-1266
+  s_5535223a8a5bd4::t_e8dddb4eda767d 158-161,179-180,238-241,252-253,751,1069-1072,1347-1350
+  s_5535223a8a5bd4::t_f3656d91b6759e 285,289,1136,1140 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafbd8420981c22177f23","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Single":285},{"Single":289},{"Single":1136},{"Single":1140}]}]}
+  s_5535223a8a5bd4::t_5929b90f038422 39-42,60,118-121,133,147-150,178,230-233,251,693,749,1039-1042,1064-1067,1116-1119,1173-1176,1327-1330,1339-1342
+  s_5535223a8a5bd4::t_e6c1adcf411f29 388-391,409-436,455,460-467,516-519,537-564,573,578-585,867,873-879,1184-1191,1196-1199,1205-1208,1212-1215,1221-1232,1246-1249,1267-1294
+.build/arm64-apple-macosx/debug/MayHookC.build/IOKitHook.c.d
+  s_5535223a8a5bd4::t_97a9b55043b764 1-912
+Sources/MayHookC/fishhook.h
+  s_5535223a8a5bd4::t_5c2ada4b3a326a 1-15 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4caf458420981c22177f14","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,15]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/include/MayLocationPackageTests-Swift.h
+  s_5535223a8a5bd4::t_356b6cfcc76908 1-376
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.build/sources
+  s_5535223a8a5bd4::t_87304da5a2a30f 1
+.build/arm64-apple-macosx/debug/MayCore.build/include/MayCore-Swift.h
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-376
+.build/arm64-apple-macosx/debug/MayHook.build/MayHook.emit-module.d
+  s_5535223a8a5bd4::t_74ae9efa3e14e5 1-4
+.build/arm64-apple-macosx/debug/MayLocationApp.build/MayLocationApp.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.superpowers/brainstorm/23245-1783401715/content/waiting.html
+  s_5535223a8a5bd4::t_e4ce1bd7b66034 1-3
+.build/arm64-apple-macosx/release/MayLocationPackageTests.build/output-file-map.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-13 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,13]}]}]}
+.build/arm64-apple-macosx/release/Modules/MayLocationApp.abi.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-9 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,9]}]}]}
+.build/arm64-apple-macosx/release/MayLocation.dSYM/Contents/Info.plist
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-20 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,20]}]}]}
+MayLocation.app/Contents/Info.plist
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-18 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,18]}]}]}
+.build/arm64-apple-macosx/debug/MayCore.build/MayCore.emit-module.d
+  s_5535223a8a5bd4::t_5929b90f038422 1-4
+.build/release.yaml
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-251 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,251]}]}]}
+package.json
+  s_5535223a8a5bd4::t_ce5140b972aa22 1-129
+.build/arm64-apple-macosx/debug/MayHookC.build/NetworkHook.c.d
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1-181,183-691
+  s_5535223a8a5bd4::t_97a9b55043b764 182
+.build/arm64-apple-macosx/debug/MayLocation.dSYM/Contents/Resources/Relocations/aarch64/MayLocation.yml
+  s_5535223a8a5bd4::t_06276a7ac4a90e 1-5
+.build/arm64-apple-macosx/release/libMayHook.dylib.dSYM/Contents/Info.plist
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-20 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,20]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationApp.build/LocationTab.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/debug/MayHookC.build/RendererHook.c.d
+  s_5535223a8a5bd4::t_97a9b55043b764 1-709
+.build/arm64-apple-macosx/release/MayHook.build/include/MayHook-Swift.h
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-378 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,378]}]}]}
+Sources/MayHookC/fishhook.c
+  s_5535223a8a5bd4::t_60e28b90b840b6 1,3-7,9-21,23-26,28-30,32-41,43-58,60-82,86,90-94,96 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4caf688420981c22177f17","tool_type":"agent","tool_id":"Write","line_ranges":[{"Single":1},{"Range":[3,7]},{"Range":[9,21]},{"Range":[23,26]},{"Range":[28,30]},{"Range":[32,41]},{"Range":[43,58]},{"Range":[60,82]},{"Single":86},{"Range":[90,94]},{"Single":96}]}]}
+  s_5535223a8a5bd4::t_a5394fec6d9219 2
+  s_5535223a8a5bd4::t_0d7842302901ef 8
+  s_5535223a8a5bd4::t_687bd92b02cc94 22
+  s_5535223a8a5bd4::t_e7ca5dbbfe7b03 27
+  s_5535223a8a5bd4::t_0ed5876bc6ae63 31
+  s_5535223a8a5bd4::t_b4330de1416711 42
+  s_5535223a8a5bd4::t_a57d7a61689f4f 59
+  s_5535223a8a5bd4::t_f1eedd64933b7c 83-85
+  s_5535223a8a5bd4::t_4766b8057874a1 87-89
+  s_5535223a8a5bd4::t_7ab0aa5e14ffd4 95
+  s_5535223a8a5bd4::t_85b6affcde5dcb 97
+.build/arm64-apple-macosx/debug/MayHookC.build/entry.c.d
+  s_5535223a8a5bd4::t_f3656d91b6759e 4-5,180-932 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafbd8420981c22177f23","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[4,5]},{"Range":[180,932]}]}]}
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1-3,6-179
+.build/arm64-apple-macosx/debug/MayLocation.dSYM/Contents/Info.plist
+  s_5535223a8a5bd4::t_06276a7ac4a90e 1-20
+.build/arm64-apple-macosx/debug/MayHook.build/HookMain.d
+  s_5535223a8a5bd4::t_74ae9efa3e14e5 1
+.build/arm64-apple-macosx/debug/MayCore.build/include/module.modulemap
+  s_5535223a8a5bd4::t_c1b8eb1615fbb2 1-3
+.build/arm64-apple-macosx/release/MayHookC.build/module.modulemap
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-4 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,4]}]}]}
+.build/arm64-apple-macosx/release/MayLocation.dSYM/Contents/Resources/Relocations/aarch64/MayLocation.yml
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-5 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,5]}]}]}
+.build/arm64-apple-macosx/debug/Modules/MayLocationPackageTests.abi.json
+  s_5535223a8a5bd4::t_356b6cfcc76908 1-9
+.build/arm64-apple-macosx/release/Modules/MayCore.abi.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-9 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,9]}]}]}
+Sources/MayHookC/entry.c
+  s_5535223a8a5bd4::t_ce2cef5e3c9df6 1-2,4-5,7-16,18-104,109-120 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4caf8d8420981c22177f1d","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,2]},{"Range":[4,5]},{"Range":[7,16]},{"Range":[18,104]},{"Range":[109,120]}]}]}
+  s_5535223a8a5bd4::t_69b09de1419195 6 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cafcb8420981c22177f26","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Single":6}]}]}
+.build/arm64-apple-macosx/debug/MayHook.build/SocketClient.d
+  s_5535223a8a5bd4::t_f944b9a4e32404 1
+.build/arm64-apple-macosx/release/MayLocationPackageTests.build/include/module.modulemap
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-3 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,3]}]}]}
+.build/arm64-apple-macosx/debug/MayCore.build/GPSTypes.d
+  s_5535223a8a5bd4::t_f8b940f6449c9b 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/VerificationOverlay.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/release/MayCore.build/include/MayCore-Swift.h
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-376 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,376]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationApp.build/ProcessPicker.d
+  s_5535223a8a5bd4::t_e6c1adcf411f29 1
+.build/arm64-apple-macosx/debug/MayLocationApp.build/CoordinationServer.d
+  s_5535223a8a5bd4::t_c1ce46e7664936 1
+.build/arm64-apple-macosx/release/MayHookC.build/FileHook.c.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-691 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,691]}]}]}
+.build/arm64-apple-macosx/debug/MayCoreTests.build/NMEAFormatterTests.d
+  s_5535223a8a5bd4::t_e8dddb4eda767d 1
+.build/arm64-apple-macosx/release/MayCore.build/include/module.modulemap
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-3 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,3]}]}]}
+.build/arm64-apple-macosx/release/description.json
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-1370 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,1370]}]}]}
+.build/arm64-apple-macosx/release/MayHook.build/MayHook.d
+  s_5535223a8a5bd4::t_74b9b0f9231c87 1-7 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cad9b8420981c22177ee4","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,7]}]}]}
+.build/arm64-apple-macosx/debug/MayLocationPackageTests.derived/runner.swift
+  s_5535223a8a5bd4::t_87304da5a2a30f 1-547
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "b44568205ee3456464403971b9e77271979e77f5",
+  "prompts": {},
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max",
+        "display_model_name": "Test-O-New"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {
+    ".build/arm64-apple-macosx/debug/MayHook.product/Objects.LinkFileList": [
+      {
+        "hash": "s_5535223a8a5bd4::t_73bccd513ebfc6",
+        "line_ranges": [
+          {
+            "Single": 9
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafd78420981c22177f29",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Single": 9
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/debug/MayHookC.build/entry.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_f3656d91b6759e",
+        "line_ranges": [
+          {
+            "Range": [
+              4,
+              5
+            ]
+          },
+          {
+            "Range": [
+              180,
+              932
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafbd8420981c22177f23",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "Range": [
+                  180,
+                  932
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/debug/MayHookC.build/fishhook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_73bccd513ebfc6",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              711
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafd78420981c22177f29",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  711
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/debug/description.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_f3656d91b6759e",
+        "line_ranges": [
+          {
+            "Single": 285
+          },
+          {
+            "Single": 289
+          },
+          {
+            "Single": 1136
+          },
+          {
+            "Single": 1140
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafbd8420981c22177f23",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Single": 285
+              },
+              {
+                "Single": 289
+              },
+              {
+                "Single": 1136
+              },
+              {
+                "Single": 1140
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/debug/plugin-tools-description.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_f3656d91b6759e",
+        "line_ranges": [
+          {
+            "Single": 285
+          },
+          {
+            "Single": 289
+          },
+          {
+            "Single": 1136
+          },
+          {
+            "Single": 1140
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafbd8420981c22177f23",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Single": 285
+              },
+              {
+                "Single": 289
+              },
+              {
+                "Single": 1136
+              },
+              {
+                "Single": 1140
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCore.build/MayCore.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              8
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCore.build/include/MayCore-Swift.h": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              376
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  376
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCore.build/include/module.modulemap": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              3
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCore.build/output-file-map.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              31
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  31
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCore.build/sources": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              4
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayCoreTests.build/output-file-map.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              31
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  31
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.build/MayHook.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              7
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.build/include/MayHook-Swift.h": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              378
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  378
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.build/include/module.modulemap": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              3
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.build/output-file-map.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              25
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  25
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.build/sources": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              3
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHook.product/Objects.LinkFileList": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              13
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/FileHook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              691
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  691
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/IOKitHook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              912
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  912
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/NetworkHook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              691
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  691
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/RendererHook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              709
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  709
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/SysctlHook.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              691
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  691
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/entry.c.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              180
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  180
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayHookC.build/module.modulemap": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              4
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocation.dSYM/Contents/Info.plist": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              20
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  20
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocation.dSYM/Contents/Resources/Relocations/aarch64/MayLocation.yml": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              5
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocation.product/Objects.LinkFileList": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              17
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  17
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocationApp.build/MayLocationApp.d": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              16
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  16
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocationApp.build/output-file-map.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              85
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  85
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocationApp.build/sources": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              13
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocationPackageTests.build/include/module.modulemap": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              3
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/MayLocationPackageTests.build/output-file-map.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              13
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/Modules/MayCore.abi.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              9
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/Modules/MayHook.abi.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              9
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/Modules/MayLocationApp.abi.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              9
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/description.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              1370
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  1370
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/libMayHook.dylib.dSYM/Contents/Info.plist": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              20
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  20
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/libMayHook.dylib.dSYM/Contents/Resources/Relocations/aarch64/libMayHook.dylib.yml": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              5
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/plugin-tools-description.json": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              1370
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  1370
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/debug.yaml": [
+      {
+        "hash": "s_5535223a8a5bd4::t_f3656d91b6759e",
+        "line_ranges": [
+          {
+            "Single": 58
+          },
+          {
+            "Range": [
+              69,
+              76
+            ]
+          },
+          {
+            "Single": 142
+          },
+          {
+            "Single": 181
+          },
+          {
+            "Single": 188
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafbd8420981c22177f23",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Single": 58
+              },
+              {
+                "Range": [
+                  69,
+                  76
+                ]
+              },
+              {
+                "Single": 142
+              },
+              {
+                "Single": 181
+              },
+              {
+                "Single": 188
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/plugin-tools.yaml": [
+      {
+        "hash": "s_5535223a8a5bd4::t_f3656d91b6759e",
+        "line_ranges": [
+          {
+            "Single": 58
+          },
+          {
+            "Range": [
+              69,
+              76
+            ]
+          },
+          {
+            "Single": 142
+          },
+          {
+            "Single": 181
+          },
+          {
+            "Single": 188
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafbd8420981c22177f23",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Single": 58
+              },
+              {
+                "Range": [
+                  69,
+                  76
+                ]
+              },
+              {
+                "Single": 142
+              },
+              {
+                "Single": 181
+              },
+              {
+                "Single": 188
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_a7bb80876d8f43",
+        "line_ranges": [
+          {
+            "Range": [
+              6,
+              14
+            ]
+          },
+          {
+            "Range": [
+              16,
+              17
+            ]
+          },
+          {
+            "Range": [
+              35,
+              36
+            ]
+          },
+          {
+            "Single": 38
+          },
+          {
+            "Range": [
+              41,
+              42
+            ]
+          },
+          {
+            "Single": 44
+          },
+          {
+            "Range": [
+              47,
+              48
+            ]
+          },
+          {
+            "Single": 50
+          },
+          {
+            "Range": [
+              53,
+              54
+            ]
+          },
+          {
+            "Single": 56
+          },
+          {
+            "Range": [
+              59,
+              62
+            ]
+          },
+          {
+            "Single": 65
+          },
+          {
+            "Range": [
+              67,
+              68
+            ]
+          },
+          {
+            "Single": 78
+          },
+          {
+            "Range": [
+              80,
+              84
+            ]
+          },
+          {
+            "Range": [
+              86,
+              91
+            ]
+          },
+          {
+            "Range": [
+              93,
+              94
+            ]
+          },
+          {
+            "Single": 96
+          },
+          {
+            "Range": [
+              98,
+              102
+            ]
+          },
+          {
+            "Single": 105
+          },
+          {
+            "Single": 107
+          },
+          {
+            "Range": [
+              109,
+              113
+            ]
+          },
+          {
+            "Single": 116
+          },
+          {
+            "Single": 118
+          },
+          {
+            "Single": 120
+          },
+          {
+            "Range": [
+              122,
+              123
+            ]
+          },
+          {
+            "Single": 125
+          },
+          {
+            "Range": [
+              127,
+              128
+            ]
+          },
+          {
+            "Single": 130
+          },
+          {
+            "Range": [
+              132,
+              133
+            ]
+          },
+          {
+            "Single": 135
+          },
+          {
+            "Range": [
+              137,
+              138
+            ]
+          },
+          {
+            "Single": 140
+          },
+          {
+            "Single": 143
+          },
+          {
+            "Single": 145
+          },
+          {
+            "Range": [
+              147,
+              148
+            ]
+          },
+          {
+            "Single": 150
+          },
+          {
+            "Range": [
+              152,
+              153
+            ]
+          },
+          {
+            "Single": 155
+          },
+          {
+            "Range": [
+              157,
+              158
+            ]
+          },
+          {
+            "Single": 160
+          },
+          {
+            "Range": [
+              162,
+              163
+            ]
+          },
+          {
+            "Single": 165
+          },
+          {
+            "Range": [
+              167,
+              168
+            ]
+          },
+          {
+            "Single": 170
+          },
+          {
+            "Single": 172
+          },
+          {
+            "Range": [
+              174,
+              175
+            ]
+          },
+          {
+            "Single": 177
+          },
+          {
+            "Single": 179
+          },
+          {
+            "Range": [
+              182,
+              186
+            ]
+          },
+          {
+            "Single": 189
+          },
+          {
+            "Single": 191
+          },
+          {
+            "Range": [
+              193,
+              200
+            ]
+          },
+          {
+            "Range": [
+              202,
+              207
+            ]
+          },
+          {
+            "Range": [
+              209,
+              210
+            ]
+          },
+          {
+            "Single": 212
+          },
+          {
+            "Single": 214
+          },
+          {
+            "Range": [
+              216,
+              217
+            ]
+          },
+          {
+            "Single": 219
+          },
+          {
+            "Single": 221
+          },
+          {
+            "Range": [
+              223,
+              226
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cade68420981c22177eed",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  6,
+                  14
+                ]
+              },
+              {
+                "Range": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "Range": [
+                  35,
+                  36
+                ]
+              },
+              {
+                "Single": 38
+              },
+              {
+                "Range": [
+                  41,
+                  42
+                ]
+              },
+              {
+                "Single": 44
+              },
+              {
+                "Range": [
+                  47,
+                  48
+                ]
+              },
+              {
+                "Single": 50
+              },
+              {
+                "Range": [
+                  53,
+                  54
+                ]
+              },
+              {
+                "Single": 56
+              },
+              {
+                "Range": [
+                  59,
+                  62
+                ]
+              },
+              {
+                "Single": 65
+              },
+              {
+                "Range": [
+                  67,
+                  68
+                ]
+              },
+              {
+                "Single": 78
+              },
+              {
+                "Range": [
+                  80,
+                  84
+                ]
+              },
+              {
+                "Range": [
+                  86,
+                  91
+                ]
+              },
+              {
+                "Range": [
+                  93,
+                  94
+                ]
+              },
+              {
+                "Single": 96
+              },
+              {
+                "Range": [
+                  98,
+                  102
+                ]
+              },
+              {
+                "Single": 105
+              },
+              {
+                "Single": 107
+              },
+              {
+                "Range": [
+                  109,
+                  113
+                ]
+              },
+              {
+                "Single": 116
+              },
+              {
+                "Single": 118
+              },
+              {
+                "Single": 120
+              },
+              {
+                "Range": [
+                  122,
+                  123
+                ]
+              },
+              {
+                "Single": 125
+              },
+              {
+                "Range": [
+                  127,
+                  128
+                ]
+              },
+              {
+                "Single": 130
+              },
+              {
+                "Range": [
+                  132,
+                  133
+                ]
+              },
+              {
+                "Single": 135
+              },
+              {
+                "Range": [
+                  137,
+                  138
+                ]
+              },
+              {
+                "Single": 140
+              },
+              {
+                "Single": 143
+              },
+              {
+                "Single": 145
+              },
+              {
+                "Range": [
+                  147,
+                  148
+                ]
+              },
+              {
+                "Single": 150
+              },
+              {
+                "Range": [
+                  152,
+                  153
+                ]
+              },
+              {
+                "Single": 155
+              },
+              {
+                "Range": [
+                  157,
+                  158
+                ]
+              },
+              {
+                "Single": 160
+              },
+              {
+                "Range": [
+                  162,
+                  163
+                ]
+              },
+              {
+                "Single": 165
+              },
+              {
+                "Range": [
+                  167,
+                  168
+                ]
+              },
+              {
+                "Single": 170
+              },
+              {
+                "Single": 172
+              },
+              {
+                "Range": [
+                  174,
+                  175
+                ]
+              },
+              {
+                "Single": 177
+              },
+              {
+                "Single": 179
+              },
+              {
+                "Range": [
+                  182,
+                  186
+                ]
+              },
+              {
+                "Single": 189
+              },
+              {
+                "Single": 191
+              },
+              {
+                "Range": [
+                  193,
+                  200
+                ]
+              },
+              {
+                "Range": [
+                  202,
+                  207
+                ]
+              },
+              {
+                "Range": [
+                  209,
+                  210
+                ]
+              },
+              {
+                "Single": 212
+              },
+              {
+                "Single": 214
+              },
+              {
+                "Range": [
+                  216,
+                  217
+                ]
+              },
+              {
+                "Single": 219
+              },
+              {
+                "Single": 221
+              },
+              {
+                "Range": [
+                  223,
+                  226
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    ".build/release.yaml": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              251
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  251
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "MayLocation.app/Contents/Info.plist": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              18
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "MayLocation.app/Contents/_CodeSignature/CodeResources": [
+      {
+        "hash": "s_5535223a8a5bd4::t_74b9b0f9231c87",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              125
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cad9b8420981c22177ee4",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  125
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHookC/entry.c": [
+      {
+        "hash": "s_5535223a8a5bd4::t_ce2cef5e3c9df6",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2
+            ]
+          },
+          {
+            "Range": [
+              4,
+              5
+            ]
+          },
+          {
+            "Range": [
+              7,
+              16
+            ]
+          },
+          {
+            "Range": [
+              18,
+              104
+            ]
+          },
+          {
+            "Range": [
+              109,
+              120
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4caf8d8420981c22177f1d",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "Range": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "Range": [
+                  7,
+                  16
+                ]
+              },
+              {
+                "Range": [
+                  18,
+                  104
+                ]
+              },
+              {
+                "Range": [
+                  109,
+                  120
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_69b09de1419195",
+        "line_ranges": [
+          {
+            "Single": 6
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cafcb8420981c22177f26",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Single": 6
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHookC/fishhook.c": [
+      {
+        "hash": "s_5535223a8a5bd4::t_60e28b90b840b6",
+        "line_ranges": [
+          {
+            "Single": 1
+          },
+          {
+            "Range": [
+              3,
+              7
+            ]
+          },
+          {
+            "Range": [
+              9,
+              21
+            ]
+          },
+          {
+            "Range": [
+              23,
+              26
+            ]
+          },
+          {
+            "Range": [
+              28,
+              30
+            ]
+          },
+          {
+            "Range": [
+              32,
+              41
+            ]
+          },
+          {
+            "Range": [
+              43,
+              58
+            ]
+          },
+          {
+            "Range": [
+              60,
+              82
+            ]
+          },
+          {
+            "Single": 86
+          },
+          {
+            "Range": [
+              90,
+              94
+            ]
+          },
+          {
+            "Single": 96
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4caf688420981c22177f17",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Single": 1
+              },
+              {
+                "Range": [
+                  3,
+                  7
+                ]
+              },
+              {
+                "Range": [
+                  9,
+                  21
+                ]
+              },
+              {
+                "Range": [
+                  23,
+                  26
+                ]
+              },
+              {
+                "Range": [
+                  28,
+                  30
+                ]
+              },
+              {
+                "Range": [
+                  32,
+                  41
+                ]
+              },
+              {
+                "Range": [
+                  43,
+                  58
+                ]
+              },
+              {
+                "Range": [
+                  60,
+                  82
+                ]
+              },
+              {
+                "Single": 86
+              },
+              {
+                "Range": [
+                  90,
+                  94
+                ]
+              },
+              {
+                "Single": 96
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHookC/fishhook.h": [
+      {
+        "hash": "s_5535223a8a5bd4::t_5c2ada4b3a326a",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              15
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4caf458420981c22177f14",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHookC/include/fishhook.h": [
+      {
+        "hash": "s_5535223a8a5bd4::t_a1fe0ae8a3be04",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              15
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4caf808420981c22177f1a",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_257712d3a95ac0": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_5c2ada4b3a326a": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_60e28b90b840b6": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_69b09de1419195": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_725c6c243c7037": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_73bccd513ebfc6": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_74b9b0f9231c87": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_a1fe0ae8a3be04": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_a7bb80876d8f43": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_b417e5a0744086": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_ce2cef5e3c9df6": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_f3656d91b6759e": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
