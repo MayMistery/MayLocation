@@ -1,0 +1,66 @@
+docs/superpowers/plans/2026-07-07-maylocation-implementation.md
+  s_5535223a8a5bd4::t_b5e0124ebd9f24 1-2527 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9ead8420981c22177b38","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,2527]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "66ef35076ad326e92aea48c4e3c3152791551f03",
+  "prompts": {},
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {
+    "docs/superpowers/plans/2026-07-07-maylocation-implementation.md": [
+      {
+        "hash": "s_5535223a8a5bd4::t_b5e0124ebd9f24",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2527
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9ead8420981c22177b38",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2527
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_b5e0124ebd9f24": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
