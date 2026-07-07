@@ -5,7 +5,7 @@
 
 ## Overview
 
-A macOS 26 native app that intercepts CoreLocation at the consumer side — injecting a swizzle dylib into target processes so they receive fake GPS coordinates instead of real ones. No SIP disable, no root privilege, no external hardware required.
+A macOS 26 native app that intercepts CoreLocation and device identification APIs at the consumer side — injecting a hook dylib into target processes so they receive fake GPS coordinates AND a fabricated device identity. Combines location simulation with full fingerprint randomization. No SIP disable, no root privilege, no external hardware required.
 
 ## Target Scope
 
@@ -19,46 +19,54 @@ A macOS 26 native app that intercepts CoreLocation at the consumer side — inje
 ## Architecture
 
 ```
-┌──────────────────────────────────────────────────────────┐
-│  MayLocation.app (SwiftUI, single process)               │
-│                                                          │
-│  ┌─────────────┐  ┌─────────────┐  ┌─────────────────┐  │
-│  │  Map Panel  │  │  Control    │  │  GPS Simulator  │  │
-│  │  (MapKit)   │  │  Panel      │  │  Engine         │  │
-│  └──────┬──────┘  └──────┬──────┘  └────────┬────────┘  │
-│         │                │                   │           │
-│  ┌──────┴────────────────┴───────────────────┴────────┐  │
-│  │        Coordination Layer (Unix Socket Server)      │  │
-│  └─────────────────────┬──────────────────────────────┘  │
-│                        │                                 │
-│  ┌─────────────────────┴──────────────────────────────┐  │
-│  │        Injection Engine                             │  │
-│  │  • Process list enumeration (NSWorkspace)           │  │
-│  │  • DYLD env launch for new processes               │  │
-│  │  • task_for_pid + mach inject for running procs    │  │
-│  └─────────────────────┬──────────────────────────────┘  │
-│                        │                                 │
-│  ┌─────────────────────┴──────────────────────────────┐  │
-│  │        NMEA TCP Server (:4352)                      │  │
-│  └────────────────────────────────────────────────────┘  │
-└──────────────────────────────────────────────────────────┘
-                         │ inject dylib
-              ┌──────────┴──────────────┐
-              │  Target App Process      │
-              │  ┌────────────────────┐  │
-              │  │  libMayHook.dylib  │  │
-              │  │  - swizzle getter  │  │
-              │  │  - swizzle delegate│  │
-              │  │  - unix socket rx  │  │
-              │  └────────────────────┘  │
-              └─────────────────────────┘
+┌───────────────────────────────────────────────────────────────┐
+│  MayLocation.app (SwiftUI, single process)                    │
+│                                                               │
+│  ┌──────────┐ ┌──────────┐ ┌────────────┐ ┌──────────────┐   │
+│  │Map Panel │ │Control   │ │ GPS Sim    │ │ Fingerprint  │   │
+│  │(MapKit)  │ │Panel     │ │ Engine     │ │ Profile Mgr  │   │
+│  └────┬─────┘ └────┬─────┘ └─────┬──────┘ └──────┬───────┘   │
+│       │             │             │               │           │
+│  ┌────┴─────────────┴─────────────┴───────────────┴────────┐  │
+│  │        Coordination Layer (Unix Socket Server)           │  │
+│  │        • Location coords + GPS params                    │  │
+│  │        • Fingerprint profile data                        │  │
+│  └──────────────────────┬──────────────────────────────────┘  │
+│                         │                                     │
+│  ┌──────────────────────┴──────────────────────────────────┐  │
+│  │        Injection Engine                                  │  │
+│  │  • Process list enumeration (NSWorkspace)                │  │
+│  │  • DYLD env launch for new processes                     │  │
+│  │  • task_for_pid + mach inject for running procs          │  │
+│  └──────────────────────┬──────────────────────────────────┘  │
+│                         │                                     │
+│  ┌──────────────────────┴──────────────────────────────────┐  │
+│  │        NMEA TCP Server (:4352)                           │  │
+│  └─────────────────────────────────────────────────────────┘  │
+└──────────────────────────┬────────────────────────────────────┘
+                           │ inject dylib
+              ┌────────────┴────────────────────┐
+              │  Target App Process              │
+              │  ┌────────────────────────────┐  │
+              │  │  libMayHook.dylib           │  │
+              │  │  ├─ Location Swizzle        │  │
+              │  │  ├─ IOKit Hook (UUID/SN)    │  │
+              │  │  ├─ Network Hook (MAC/host) │  │
+              │  │  ├─ Sysctl Hook (CPU/mem)   │  │
+              │  │  ├─ FileSystem Hook (IDs)   │  │
+              │  │  ├─ Renderer Hook (canvas)  │  │
+              │  │  └─ Socket Client (config)  │  │
+              │  └────────────────────────────┘  │
+              └─────────────────────────────────┘
 ```
 
 ## Modules
 
 ### 1. UI Layer (SwiftUI, Split Panel)
 
-**Left Panel — Control:**
+**Left Panel — Control (tabbed):**
+
+**Tab 1: Location**
 - Target process picker (running processes list with filter)
 - Coordinate input (manual lat/lon/alt or map click)
 - GPS simulation parameters:
@@ -69,7 +77,19 @@ A macOS 26 native app that intercepts CoreLocation at the consumer side — inje
 - Injection status indicator per target
 - NMEA server status + connected clients count
 
-**Right Panel — Map:**
+**Tab 2: Fingerprint Profile**
+- Active profile selector (dropdown)
+- Profile editor:
+  - Hardware: UUID, serial, model (auto-generate or manual)
+  - Network: MAC address, hostname
+  - System: CPU brand/cores, memory, OS version
+  - Renderer: canvas seed, audio seed, WebGL string
+- "Randomize All" button — generates a fresh coherent profile
+- "Import from System" — captures current real values as a baseline
+- Profile CRUD: create / duplicate / rename / delete
+- Per-field toggle: enable/disable individual hooks
+
+**Right Panel — Map + Verification:**
 - MapKit view (supports standard/satellite/hybrid)
 - Click-to-set-location interaction
 - Current fake position marker (with jitter visualization ring)
@@ -158,14 +178,91 @@ Standard NMEA-0183 sentences output at 1Hz:
 - Data synchronized with GPS Simulation Engine
 - Valid checksums on all sentences
 
-### 6. Verification Panel (built into UI)
+### 6. Fingerprint Randomization Engine
 
-A small panel showing:
-- Real system location (MayLocation's own CLLocation, if authorized)
+Extends `libMayHook.dylib` to intercept all device identification APIs, making the target process appear as a different machine entirely.
+
+**Hook Layer 1: IOKit (Hardware Identifiers)**
+
+| Target | Hook Method | Effect |
+|--------|-------------|--------|
+| `IOPlatformUUID` | Hook `IORegistryEntryCreateCFProperty` for key "IOPlatformUUID" | Return random UUID |
+| `IOPlatformSerialNumber` | Same hook, key "IOPlatformSerialNumber" | Return random 10-12 char alphanumeric |
+| `hw.model` via sysctl | Hook `sysctl` for `CTL_HW` + `HW_MODEL` | Return randomized model string |
+| `ioreg` command | Hook `posix_spawn`/`NSTask` — if argv contains "ioreg", redirect to our fake ioreg shim | Return fully fabricated IORegistry output |
+
+**Hook Layer 2: Network Identifiers**
+
+| Target | Hook Method | Effect |
+|--------|-------------|--------|
+| MAC address | Hook `getifaddrs()` — patch `AF_LINK` entries | Return randomized MAC (preserving OUI vendor prefix for realism) |
+| Hostname | Hook `gethostname()` | Return configured fake hostname |
+| Network interfaces | Hook `getifaddrs()` — modify interface names/addresses | Consistent fake network topology |
+
+**Hook Layer 3: System Metadata**
+
+| Target | Hook Method | Effect |
+|--------|-------------|--------|
+| `sysctl(hw.ncpu)` | Hook `sysctl()` for hw.* keys | Return configured CPU core count |
+| `sysctl(hw.memsize)` | Same | Return configured memory size |
+| `sysctl(hw.cpufamily)` | Same | Return different CPU family |
+| `uname()` | Hook `uname()` syscall wrapper | Modify machine/nodename fields |
+| `NSProcessInfo.operatingSystemVersion` | ObjC swizzle | Return configured OS version |
+
+**Hook Layer 4: App-Stored ID Files**
+
+| Target | Hook Method | Effect |
+|--------|-------------|--------|
+| Claude `ant-did` | Hook `open()`/`read()` for paths matching `*/Claude/ant-did` | Return pre-generated random UUID (base64) |
+| Claude `ant-device-registry.json` | Same pattern | Return empty/fresh registry |
+| Generic `machine-id` files | Hook reads of `*/machine-id`, `*/.machine-id` | Return consistent random ID |
+| Keychain entries | Hook `SecItemCopyMatching` for specific service/account patterns | Return empty results or fabricated entries |
+
+**Hook Layer 5: Electron/Chromium Renderer Fingerprints**
+
+| Target | Hook Method | Effect |
+|--------|-------------|--------|
+| Canvas 2D fingerprint | Hook `CGBitmapContextCreate` — add subtle noise to pixel output | Different hash each profile |
+| WebGL renderer string | Hook `glGetString(GL_RENDERER)` | Return generic GPU string |
+| AudioContext | Hook `AudioUnitRender` — add micro-noise | Different audio fingerprint |
+| `navigator.hardwareConcurrency` | Via Chromium command-line flag injection | Match configured CPU count |
+
+**Fingerprint Profile System:**
+
+A "profile" encapsulates a complete fake device identity:
+```
+{
+  "name": "Profile-Tokyo-1",
+  "hardware_uuid": "A1B2C3D4-E5F6-...",
+  "serial_number": "C02XG2JHKXF1",
+  "model": "Mac15,6",
+  "hostname": "MacBook-Pro-14",
+  "mac_address": "a4:83:e7:xx:xx:xx",
+  "cpu_brand": "Apple M3 Pro",
+  "cpu_cores": 12,
+  "memory_gb": 18,
+  "os_version": "26.3.0",
+  "disk_uuid": "...",
+  "canvas_seed": 42,
+  "audio_seed": 7
+}
+```
+
+Profiles can be:
+- Auto-generated (full random)
+- Cloned from real devices (import from another Mac)
+- Manually configured per-field
+- Saved/loaded from disk
+
+### 7. Verification Panel (built into UI)
+
+A panel showing:
+- Real system identity vs injected fake identity (side-by-side comparison)
+- Per-field status: original value → spoofed value
 - Injected fake location (what targets are receiving)
-- Delta between real and fake (distance in meters)
 - Per-target injection status (connected/disconnected/error)
 - NMEA client connections
+- "Fingerprint Test" button: launches a test renderer that reads all identifiers and displays what the target would see
 
 ## Prerequisites
 
@@ -199,12 +296,18 @@ A small panel showing:
 2. Change coordinates in UI → target updates within 1 second
 3. Coordinates show natural GPS-like jitter (not static)
 4. NMEA TCP server outputs valid sentences parseable by gpsd
-5. Verification panel confirms injection is active and coordinates match
+5. Target app reads IOPlatformUUID → gets fake UUID from active profile
+6. Target app reads MAC address → gets randomized MAC
+7. Target app reads hostname/sysctl → gets profile values
+8. Claude Desktop launched with hook → `ant-did` file read returns random UUID
+9. Fingerprint Test button shows all spoofed values matching active profile
+10. Verification panel confirms injection is active for all hook layers
 
 ## Out of Scope (v1)
 
 - Route/movement simulation (GPX playback)
 - Joystick/keyboard movement control
-- App Store app injection
-- Favorites/bookmarks management
-- Multiple simultaneous target coordinate sets (all targets get same location)
+- App Store app injection (hardened runtime)
+- TLS fingerprint (JA3/JA4) spoofing (requires network-level proxy)
+- Canvas/WebGL noise at GPU driver level (v1 hooks at framework level only)
+- Multiple simultaneous profiles for different targets (all targets share one profile)
