@@ -18,8 +18,8 @@ public struct LocationConfig: Codable, Sendable, Equatable {
     public var updateHz: Double
     public var coldStart: Bool
 
-    public init(latitude: Double = 35.6762, longitude: Double = 139.6503,
-                altitude: Double = 40, jitterRadius: Double = 5,
+    public init(latitude: Double = 1.2847, longitude: Double = 103.8610,
+                altitude: Double = 15, jitterRadius: Double = 5,
                 accuracyMin: Double = 5, accuracyMax: Double = 15,
                 updateHz: Double = 1.0, coldStart: Bool = false) {
         self.latitude = latitude

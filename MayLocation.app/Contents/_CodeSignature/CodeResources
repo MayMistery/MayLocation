@@ -3,17 +3,29 @@
 <plist version="1.0">
 <dict>
 	<key>files</key>
-	<dict/>
+	<dict>
+		<key>Resources/AppIcon.svg</key>
+		<data>
+		fLu1SaZJCSHBvNAz5sc3InjAsAo=
+		</data>
+	</dict>
 	<key>files2</key>
 	<dict>
 		<key>Frameworks/libMayHook.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			lNNatsVf1/6DqnmyTTm6nnuwnHI=
+			Y2ipkZJukwtq6jG5YhaNMv5ZN6c=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"94d35ab6c55fd7fe83aa79b24d39ba9e7bb09c72"</string>
+			<string>cdhash H"6368a991926e930b6aea31b962168d32fe5937a7"</string>
+		</dict>
+		<key>Resources/AppIcon.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			w60vOq3GMGyT1zoC7HuiHxMKNkprK9o6T4mNECStc6U=
+			</data>
 		</dict>
 	</dict>
 	<key>rules</key>

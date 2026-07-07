@@ -5,8 +5,11 @@ import MayCore
 
 struct MapPanel: View {
     @Environment(AppState.self) var state
-    @State private var position: MapCameraPosition = .automatic
+    @State private var position: MapCameraPosition = .camera(
+        MapCamera(centerCoordinate: CLLocationCoordinate2D(latitude: 1.2847, longitude: 103.8610), distance: 8000)
+    )
     @State private var searchText = ""
+    @State private var searchError = ""
 
     var body: some View {
         ZStack(alignment: .topTrailing) {
@@ -41,15 +44,20 @@ struct MapPanel: View {
                 }
             }
 
-            VStack(spacing: 8) {
+            VStack(alignment: .trailing, spacing: 8) {
                 HStack {
                     TextField("Search location...", text: $searchText)
                         .textFieldStyle(.roundedBorder)
                         .frame(width: 220)
-                        .onSubmit { searchLocation() }
-                    Button(action: searchLocation) {
+                        .onSubmit { performSearch() }
+                    Button(action: performSearch) {
                         Image(systemName: "magnifyingglass")
                     }
+                }
+                if !searchError.isEmpty {
+                    Text(searchError)
+                        .font(.caption2)
+                        .foregroundStyle(.red)
                 }
 
                 VerificationOverlay()
@@ -58,17 +66,23 @@ struct MapPanel: View {
         }
     }
 
-    private func searchLocation() {
+    private func performSearch() {
         guard !searchText.isEmpty else { return }
-        let request = MKLocalSearch.Request()
-        request.naturalLanguageQuery = searchText
-        Task {
-            let search = MKLocalSearch(request: request)
-            if let response = try? await search.start(),
-               let coord = response.mapItems.first?.placemark.coordinate {
-                state.updateLocation(lat: coord.latitude, lon: coord.longitude)
-                position = .camera(MapCamera(centerCoordinate: coord, distance: 5000))
+        searchError = ""
+
+        let geocoder = CLGeocoder()
+        geocoder.geocodeAddressString(searchText) { placemarks, error in
+            if let error {
+                searchError = error.localizedDescription
+                return
             }
+            guard let location = placemarks?.first?.location?.coordinate else {
+                searchError = "No results"
+                return
+            }
+            state.updateLocation(lat: location.latitude, lon: location.longitude)
+            position = .camera(MapCamera(centerCoordinate: location, distance: 5000))
+            searchError = ""
         }
     }
 }
