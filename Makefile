@@ -27,7 +27,7 @@ bundle:
 	@cp "$(BUILD_DIR)/MayLocation" "$(CONTENTS)/MacOS/"
 	@cp "$(BUILD_DIR)/libMayHook.dylib" "$(CONTENTS)/Frameworks/"
 	@cp "$(ROOT)/Resources/Info.plist" "$(CONTENTS)/"
-	@cp "$(ROOT)/Resources/AppIcon.svg" "$(CONTENTS)/Resources/" 2>/dev/null || true
+	@cp "$(ROOT)/Resources/AppIcon.icns" "$(CONTENTS)/Resources/" 2>/dev/null || true
 	@codesign --force --sign - --entitlements "$(ROOT)/Resources/MayLocation.entitlements" "$(CONTENTS)/Frameworks/libMayHook.dylib"
 	@codesign --force --sign - --entitlements "$(ROOT)/Resources/MayLocation.entitlements" "$(APP)"
 
