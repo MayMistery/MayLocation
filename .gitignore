@@ -1,2 +1,4 @@
 .build/
 MayLocation.app/
+.superpowers/
+package.json
