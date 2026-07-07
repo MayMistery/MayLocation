@@ -1,0 +1,23 @@
+README_CN.md
+  s_5535223a8a5bd4::t_eae2515317ba04 2
+README.md
+  s_5535223a8a5bd4::t_564b73a03f686c 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "3d9db7551ab8fef304dfc80217913e2e72a40cba",
+  "prompts": {},
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
