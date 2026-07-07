@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Purple diagonal gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <!-- Same gradient for the pin dot -->
+    <linearGradient id="dotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <!-- Clip path for macOS rounded rectangle -->
+    <clipPath id="iconClip">
+      <rect x="0" y="0" width="1024" height="1024" rx="230" ry="230"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background: macOS rounded rectangle -->
+  <rect x="0" y="0" width="1024" height="1024" rx="230" ry="230" fill="url(#bgGradient)"/>
+
+  <!-- Fingerprint-style concentric arcs -->
+  <g clip-path="url(#iconClip)">
+    <!-- Outer arcs flowing outward from center -->
+    <circle cx="512" cy="480" r="380" fill="none" stroke="white" stroke-width="2.5" opacity="0.15" stroke-dasharray="180 60 120 80"/>
+    <circle cx="512" cy="480" r="340" fill="none" stroke="white" stroke-width="2.5" opacity="0.18" stroke-dasharray="150 70 100 90"/>
+    <circle cx="512" cy="480" r="300" fill="none" stroke="white" stroke-width="2" opacity="0.2" stroke-dasharray="120 50 140 70"/>
+    <circle cx="512" cy="480" r="260" fill="none" stroke="white" stroke-width="2" opacity="0.22" stroke-dasharray="100 80 90 60"/>
+    <circle cx="512" cy="480" r="220" fill="none" stroke="white" stroke-width="2" opacity="0.25" stroke-dasharray="80 60 110 50"/>
+    <circle cx="512" cy="480" r="185" fill="none" stroke="white" stroke-width="1.8" opacity="0.28" stroke-dasharray="70 40 90 60"/>
+    <circle cx="512" cy="480" r="155" fill="none" stroke="white" stroke-width="1.8" opacity="0.3" stroke-dasharray="60 50 80 40"/>
+    <circle cx="512" cy="480" r="130" fill="none" stroke="white" stroke-width="1.5" opacity="0.32" stroke-dasharray="50 30 70 50"/>
+    <circle cx="512" cy="480" r="108" fill="none" stroke="white" stroke-width="1.5" opacity="0.35" stroke-dasharray="40 35 55 40"/>
+
+    <!-- Additional fingerprint arcs offset slightly for organic feel -->
+    <path d="M 350 350 A 200 200 0 0 1 674 350" fill="none" stroke="white" stroke-width="2" opacity="0.16" stroke-linecap="round"/>
+    <path d="M 380 320 A 170 170 0 0 1 644 320" fill="none" stroke="white" stroke-width="1.8" opacity="0.18" stroke-linecap="round"/>
+    <path d="M 350 620 A 200 200 0 0 0 674 620" fill="none" stroke="white" stroke-width="2" opacity="0.16" stroke-linecap="round"/>
+    <path d="M 380 650 A 170 170 0 0 0 644 650" fill="none" stroke="white" stroke-width="1.8" opacity="0.18" stroke-linecap="round"/>
+
+    <!-- Pulse rings around pin -->
+    <circle cx="512" cy="440" r="170" fill="none" stroke="white" stroke-width="3" opacity="0.2"/>
+    <circle cx="512" cy="440" r="210" fill="none" stroke="white" stroke-width="2.5" opacity="0.25"/>
+    <circle cx="512" cy="440" r="255" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
+    <circle cx="512" cy="440" r="305" fill="none" stroke="white" stroke-width="1.5" opacity="0.4"/>
+
+    <!-- Location Pin -->
+    <g transform="translate(512, 480)">
+      <!-- Pin body: teardrop/marker shape -->
+      <path d="M 0 -200 
+               C 110 -200, 180 -120, 180 -40 
+               C 180 60, 80 160, 0 260 
+               C -80 160, -180 60, -180 -40 
+               C -180 -120, -110 -200, 0 -200 Z" 
+            fill="white"/>
+      <!-- Pin inner dot with gradient fill -->
+      <circle cx="0" cy="-40" r="65" fill="url(#dotGradient)"/>
+    </g>
+  </g>
+</svg>

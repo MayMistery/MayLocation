@@ -16,7 +16,6 @@ struct FingerprintTab: View {
                 HStack {
                     Button("Randomize All") {
                         state.activeProfile = .random(name: state.activeProfile.name)
-                        state.broadcastProfile()
                     }
                     Button("New Profile") {
                         let p = FingerprintProfile.random()
@@ -47,12 +46,10 @@ struct FingerprintTab: View {
                 }
                 LabeledContent("OS Version") { TextField("", text: $s.activeProfile.osVersion) }
             }
-
-            Section {
-                Button("Apply to Targets") { state.broadcastProfile() }
-                    .buttonStyle(.borderedProminent)
-            }
         }
         .formStyle(.grouped)
+        .onChange(of: state.activeProfile) {
+            state.broadcastProfile()
+        }
     }
 }

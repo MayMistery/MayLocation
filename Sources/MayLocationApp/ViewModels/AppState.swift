@@ -15,6 +15,7 @@ final class AppState {
     let gpsSimulator = GPSSimulator()
     let nmeaServer = NMEAServer()
     let coordinator = CoordinationServer()
+    private var nmeaTimer: Timer?
 
     struct InjectedTarget: Identifiable, Sendable {
         let id = UUID()
@@ -36,10 +37,20 @@ final class AppState {
         isSimulating = true
         gpsSimulator.start(with: locationConfig)
         nmeaServer.start()
+        broadcastProfile()
+
+        nmeaTimer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { [weak self] _ in
+            guard let self else { return }
+            if let fix = self.gpsSimulator.currentFix {
+                self.nmeaServer.broadcast(fix: fix)
+            }
+        }
     }
 
     func stopSimulation() async {
         isSimulating = false
+        nmeaTimer?.invalidate()
+        nmeaTimer = nil
         gpsSimulator.stop()
         nmeaServer.stop()
         await coordinator.stop()

@@ -26,7 +26,7 @@ struct LocationTab: View {
                 }
             }
 
-            Section("GPS Simulation") {
+            Section("GPS Realism") {
                 LabeledContent("Jitter Radius") {
                     HStack {
                         Slider(value: $s.locationConfig.jitterRadius, in: 1...20, step: 1)
@@ -51,19 +51,37 @@ struct LocationTab: View {
                         Text("m")
                     }
                 }
-                Toggle("Cold Start Simulation", isOn: $s.locationConfig.coldStart)
+                Toggle(isOn: $s.locationConfig.coldStart) {
+                    VStack(alignment: .leading) {
+                        Text("Simulate GPS Warm-up")
+                        Text("Starts with low accuracy, improves over ~15s (like real GPS)")
+                            .font(.caption2)
+                            .foregroundStyle(.secondary)
+                    }
+                }
             }
 
             Section("NMEA Server") {
                 LabeledContent("Port") { Text("4352").monospaced() }
                 LabeledContent("Clients") { Text("\(state.nmeaServer.clientCount)") }
                 LabeledContent("Status") {
-                    Circle()
-                        .fill(state.nmeaServer.isRunning ? .green : .gray)
-                        .frame(width: 8, height: 8)
+                    HStack(spacing: 4) {
+                        Circle()
+                            .fill(state.nmeaServer.isRunning ? .green : .gray)
+                            .frame(width: 8, height: 8)
+                        Text(state.nmeaServer.isRunning ? "Running" : "Stopped")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
                 }
             }
         }
         .formStyle(.grouped)
+        .onChange(of: state.locationConfig) {
+            if state.isSimulating {
+                state.gpsSimulator.updateConfig(state.locationConfig)
+                Task { await state.coordinator.broadcast(.updateLocation(state.locationConfig)) }
+            }
+        }
     }
 }

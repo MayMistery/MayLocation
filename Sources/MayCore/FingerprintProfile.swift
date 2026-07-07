@@ -1,6 +1,6 @@
 import Foundation
 
-public struct FingerprintProfile: Codable, Sendable, Identifiable {
+public struct FingerprintProfile: Codable, Sendable, Identifiable, Equatable {
     public var id: UUID
     public var name: String
     public var hardwareUUID: String

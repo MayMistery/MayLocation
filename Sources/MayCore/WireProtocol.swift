@@ -8,7 +8,7 @@ public enum MayMessage: Codable, Sendable {
     case status(HookStatus)
 }
 
-public struct LocationConfig: Codable, Sendable {
+public struct LocationConfig: Codable, Sendable, Equatable {
     public var latitude: Double
     public var longitude: Double
     public var altitude: Double
