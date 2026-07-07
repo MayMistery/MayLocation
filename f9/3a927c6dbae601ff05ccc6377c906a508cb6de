@@ -1,0 +1,80 @@
+Makefile
+  s_5535223a8a5bd4::t_b2351fc3b06e9c 30 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4cc1538420981c2217810f","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Single":30}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "f93a927c6dbae601ff05ccc6377c906a508cb6de",
+  "prompts": {},
+  "humans": {
+    "h_b1a1e3a58d3b43": {
+      "author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max",
+        "display_model_name": "Test-O-New"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {
+    "Makefile": [
+      {
+        "hash": "s_5535223a8a5bd4::t_b2351fc3b06e9c",
+        "line_ranges": [
+          {
+            "Single": 30
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4cc1538420981c2217810f",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Single": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_000e701e67abb6": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_6c969f0c96daa5": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_b2351fc3b06e9c": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
