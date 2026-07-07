@@ -19,11 +19,19 @@ let package = Package(
             path: "Sources/MayLocationApp"
         ),
         .target(
-            name: "MayHook",
-            dependencies: ["MayCore"],
-            path: "Sources/MayHook",
+            name: "MayHookC",
+            path: "Sources/MayHookC",
             publicHeadersPath: "include",
             cSettings: [.unsafeFlags(["-fmodules"])],
+            linkerSettings: [
+                .linkedFramework("IOKit"),
+                .linkedFramework("OpenGL"),
+            ]
+        ),
+        .target(
+            name: "MayHook",
+            dependencies: ["MayCore", "MayHookC"],
+            path: "Sources/MayHook",
             linkerSettings: [
                 .linkedFramework("CoreLocation"),
                 .linkedFramework("IOKit"),
