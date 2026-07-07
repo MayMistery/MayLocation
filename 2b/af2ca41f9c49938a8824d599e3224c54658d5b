@@ -1,0 +1,437 @@
+Sources/MayCore/FingerprintProfile.swift
+  s_5535223a8a5bd4::t_067c612d6840e1 1-7 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4af8420981c22177b83","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,7]}]}]}
+Resources/MayLocation.entitlements
+  s_5535223a8a5bd4::t_ce16eacbb61679 1-16 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4b78420981c22177b8c","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,16]}]}]}
+Package.swift
+  s_5535223a8a5bd4::t_bad2925d138af0 1-40 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4f38420981c22177ba1","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,40]}]}]}
+Sources/MayCore/WireProtocol.swift
+  s_5535223a8a5bd4::t_bad2925d138af0 1-72 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4f38420981c22177ba1","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,72]}]}]}
+Resources/Info.plist
+  s_5535223a8a5bd4::t_bad2925d138af0 1-18 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4f38420981c22177ba1","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,18]}]}]}
+Tests/MayCoreTests/PlaceholderTest.swift
+  s_5535223a8a5bd4::t_ec50b3ed860108 1-9 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4bc8420981c22177b98","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,9]}]}]}
+Sources/MayCore/GPSTypes.swift
+  s_5535223a8a5bd4::t_61fcc4c9d928fe 1-47 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4b08420981c22177b86","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,47]}]}]}
+Sources/MayLocationApp/MayLocationApp.swift
+  s_5535223a8a5bd4::t_3fd88727a97c8a 1 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4bc8420981c22177b95","tool_type":"agent","tool_id":"Write","line_ranges":[{"Single":1}]}]}
+Sources/MayHook/Placeholder.swift
+  s_5535223a8a5bd4::t_9e9fd0dfcd77e0 1 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4bb8420981c22177b92","tool_type":"agent","tool_id":"Write","line_ranges":[{"Single":1}]}]}
+Sources/MayHook/include/MayHookConfig.h
+  s_5535223a8a5bd4::t_bad2925d138af0 1-36 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4ca4f38420981c22177ba1","tool_type":"agent","tool_id":"Shell","line_ranges":[{"Range":[1,36]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "2baf2ca41f9c49938a8824d599e3224c54658d5b",
+  "prompts": {},
+  "humans": {
+    "h_b1a1e3a58d3b43": {
+      "author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max",
+        "display_model_name": "Test-O-New"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {
+    "Package.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_bad2925d138af0",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              40
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4f38420981c22177ba1",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  40
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Resources/Info.plist": [
+      {
+        "hash": "s_5535223a8a5bd4::t_bad2925d138af0",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              18
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4f38420981c22177ba1",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Resources/MayLocation.entitlements": [
+      {
+        "hash": "s_5535223a8a5bd4::t_ce16eacbb61679",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              16
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4b78420981c22177b8c",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  16
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayCore/FingerprintProfile.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_067c612d6840e1",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              7
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4af8420981c22177b83",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayCore/GPSTypes.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_61fcc4c9d928fe",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              47
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4b08420981c22177b86",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  47
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayCore/WireProtocol.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_bad2925d138af0",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              72
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4f38420981c22177ba1",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  72
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHook/Placeholder.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_9e9fd0dfcd77e0",
+        "line_ranges": [
+          {
+            "Single": 1
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4bb8420981c22177b92",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Single": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayHook/include/MayHookConfig.h": [
+      {
+        "hash": "s_5535223a8a5bd4::t_bad2925d138af0",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              36
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4f38420981c22177ba1",
+            "tool_type": "agent",
+            "tool_id": "Shell",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  36
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Sources/MayLocationApp/MayLocationApp.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_3fd88727a97c8a",
+        "line_ranges": [
+          {
+            "Single": 1
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4bc8420981c22177b95",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Single": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Tests/MayCoreTests/PlaceholderTest.swift": [
+      {
+        "hash": "s_5535223a8a5bd4::t_ec50b3ed860108",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              9
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4ca4bc8420981c22177b98",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_067c612d6840e1": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_122fa4ce5208aa": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_1b427f44c4fbf4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_3fd88727a97c8a": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_4cf7a3622c6ce0": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_61fcc4c9d928fe": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_64bfa7185f7c9c": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_78dc73c428148d": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_95caf67305ff0b": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_9e9fd0dfcd77e0": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_bad2925d138af0": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_bce88aa59bc6a8": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_c1b8eb1615fbb2": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_ce16eacbb61679": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_ec50b3ed860108": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
