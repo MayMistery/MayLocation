@@ -1,0 +1,249 @@
+docs/superpowers/specs/2026-07-07-maylocation-design.md
+  s_5535223a8a5bd4::t_4e900fb0826956 299-304,310-313 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9c8d8420981c22177ae8","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Range":[299,304]},{"Range":[310,313]}]}]}
+  s_5535223a8a5bd4::t_fcfa3780efdca1 67-69,80-92 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9ca08420981c22177aeb","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Range":[67,69]},{"Range":[80,92]}]}]}
+  s_5535223a8a5bd4::t_3a6a879bf3a346 22-60 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9c6f8420981c22177ae5","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Range":[22,60]}]}]}
+  s_5535223a8a5bd4::t_3e144cf503e6b9 8 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9cc48420981c22177af4","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Single":8}]}]}
+  s_5535223a8a5bd4::t_fa8832665dfe69 181-257,259-261,265 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4c9c1b8420981c22177ae2","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Range":[181,257]},{"Range":[259,261]},{"Single":265}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "84114b205049383fa026bfc6fa85bbcfd63c4b48",
+  "prompts": {},
+  "sessions": {
+    "s_5535223a8a5bd4": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4c8c228420981c221777da",
+        "model": "c_o_new__max"
+      },
+      "human_author": "MayLocation Dev <dev@maylocation.local>"
+    }
+  },
+  "attestation_metadata": {
+    "docs/superpowers/specs/2026-07-07-maylocation-design.md": [
+      {
+        "hash": "s_5535223a8a5bd4::t_4e900fb0826956",
+        "line_ranges": [
+          {
+            "Range": [
+              299,
+              304
+            ]
+          },
+          {
+            "Range": [
+              310,
+              313
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9c8d8420981c22177ae8",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Range": [
+                  299,
+                  304
+                ]
+              },
+              {
+                "Range": [
+                  310,
+                  313
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_fcfa3780efdca1",
+        "line_ranges": [
+          {
+            "Range": [
+              67,
+              69
+            ]
+          },
+          {
+            "Range": [
+              80,
+              92
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9ca08420981c22177aeb",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Range": [
+                  67,
+                  69
+                ]
+              },
+              {
+                "Range": [
+                  80,
+                  92
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_3a6a879bf3a346",
+        "line_ranges": [
+          {
+            "Range": [
+              22,
+              60
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9c6f8420981c22177ae5",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Range": [
+                  22,
+                  60
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_3e144cf503e6b9",
+        "line_ranges": [
+          {
+            "Single": 8
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9cc48420981c22177af4",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Single": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_5535223a8a5bd4::t_fa8832665dfe69",
+        "line_ranges": [
+          {
+            "Range": [
+              181,
+              257
+            ]
+          },
+          {
+            "Range": [
+              259,
+              261
+            ]
+          },
+          {
+            "Single": 265
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4c9c1b8420981c22177ae2",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Range": [
+                  181,
+                  257
+                ]
+              },
+              {
+                "Range": [
+                  259,
+                  261
+                ]
+              },
+              {
+                "Single": 265
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_3a6a879bf3a346": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_3e144cf503e6b9": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_4e900fb0826956": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_ce5140b972aa22": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_fa8832665dfe69": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_fcfa3780efdca1": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
