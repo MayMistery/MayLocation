@@ -1,0 +1,7 @@
+{"type":"server-started","port":53085,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:53085","screen_dir":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/content","state_dir":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/state"}
+{"type":"screen-added","file":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/content/ui-direction.html"}
+{"type":"screen-updated","file":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/content/ui-direction.html"}
+{"source":"user-event","type":"click","text":"B. Split Panel (经典专业工具)\n      左侧为参数控制面板，右侧为地图视图。类似 Xcode Instruments 的专业布局，信息密度高，适合精确控制。支持 Light/Dark 双模式。","choice":"split-panel","id":null,"timestamp":1783401988349}
+{"type":"screen-added","file":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/content/waiting.html"}
+{"type":"screen-updated","file":"/Users/bytedance/Desktop/mayLocation/.superpowers/brainstorm/23245-1783401715/content/waiting.html"}
+{"type":"server-stopped","reason":"idle timeout"}
