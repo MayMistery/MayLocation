@@ -1,0 +1,24 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "9e6270d037d02f037ec3f7ec50379504b4b3057e",
+  "prompts": {},
+  "attestation_metadata": {},
+  "remote_transcripts": {
+    "s_5535223a8a5bd4": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_5535223a8a5bd4::t_e4ce1bd7b66034": {
+      "tool": "trae",
+      "conversation_id": "6a4c8c228420981c221777da",
+      "session_id": "6a4c8c228420981c221777da",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
